@@ -73,6 +73,8 @@ Ministry of Science and ICT (administered by Korea Student Aid Foundation, KOSAF
 
 #### International Journal
 
+ Jongwon Park, Inhyo Lee, Junseo Park, **Sukheon Kang**, and Seunghwa Ryu\*, "SKIP-BO: Structural knowledge-informed priors with a kernel ensemble for constrained Bayesian optimization", submitted.
+
  Songho Lee†, Sangwoo Jung†, **Sukheon Kang**, Jun Kyu Choe, and Seunghwa Ryu\*, "Parametric Physics-Informed Neural Network for Forward Analysis and Inverse Design of Wire-Braided Tube Actuators", submitted.
 
  Chanhee An, **Sukheon Kang**, Hyeonbin Moon, Wonjin Choi, Gyu-Han Lee, Hongmin Oh, Dong Hyun Yang, Seunghwa Ryu, Doosang Kim, Simon Song, and Hyun Jin Kim\*, "Stress-to-Strength Ratio for Assessing Rupture Risk in Abdominal Aortic Aneurysms: A Computational Study", submitted.
